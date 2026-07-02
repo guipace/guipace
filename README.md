@@ -21,7 +21,7 @@ ex-finance (MBA) who thinks about infrastructure in terms of cost, risk, and bus
 
 ### What I'm doing now
 
-- Leading **Site Reliability Engineering at Going** — reliability, platform engineering, cloud cost, and security across production Kubernetes on AWS.
+Leading **Site Reliability Engineering at Going** — reliability, platform engineering, cloud cost, and security across production Kubernetes on AWS.
 
 ### What I work with
 
