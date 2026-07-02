@@ -1,35 +1,41 @@
 <h2 align="center">Guilherme Pace</h2>
-
-<p align="center">Driven software engineer with a background in finance. Curious problem solver and passionate for tackling challenges that combine analytical and strategic thinking. I enjoy the process of developing applications and collaborating with others to develop effective software solutions. I also have a life-long passion for aviation and the sport of soaring in particular.</p>
+<p align="center"><strong>Site Reliability Engineering Manager @ Going</strong></p>
+<p align="center">
+Reliability &amp; platform engineering for a high-traffic travel platform ·
+ex-finance (MBA) who thinks about infrastructure in terms of cost, risk, and business impact.
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/guilhermepace/">
-    <img
-      alt="Linkedin"
-      src="https://img.shields.io/badge/linkedin-29bb89?logo=linkedin&logoColor=white&style=for-the-badge"
-    />
+    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=for-the-badge" />
+  </a>
+  <a href="https://www.guilhermepace.com">
+    <img alt="Website" src="https://img.shields.io/badge/Website-29bb89?logo=safari&logoColor=white&style=for-the-badge" />
   </a>
   <a href="mailto:pace.gui@gmail.com">
-    <img
-      alt="Email"
-      src="https://img.shields.io/badge/email-29bb89?style=for-the-badge&logo=Gmail&logoColor=white"
-    />
+    <img alt="Email" src="https://img.shields.io/badge/Email-EA4335?logo=gmail&logoColor=white&style=for-the-badge" />
   </a>
 </p>
 
-🌎 Falo Português fluentemente
+---
 
-<!--
-**guipace/guipace** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### What I'm doing now
 
-Here are some ideas to get you started:
+- Leading **Site Reliability Engineering at Going** — reliability, platform engineering, cloud cost, and security across production Kubernetes on AWS.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I work with
+
+**Cloud &amp; infra** &nbsp;·&nbsp; AWS · Kubernetes (EKS) · Terraform / OpenTofu · Flux (GitOps) · Karpenter · KEDA · Helm<br>
+**Observability** &nbsp;·&nbsp; Datadog · Prometheus · OpenTelemetry · Grafana<br>
+**Edge &amp; networking** &nbsp;·&nbsp; Cloudflare · Traefik<br>
+**Web** &nbsp;·&nbsp; React · Next.js<br>
+**Data** &nbsp;·&nbsp; PostgreSQL · Redis / Valkey
+
+### Background
+
+Extensive experience in finance and strategy — an MBA, a private-equity portfolio, corporate development and investor relations — before changing careers to software engineering in 2020. That lens still drives how I approach infrastructure: cost, risk, and business impact, not just uptime.
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=guipace&show_icons=true&hide_border=true&count_private=true&include_all_commits=true" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=guipace&layout=compact&hide_border=true&langs_count=8" height="150" />
+</p>
