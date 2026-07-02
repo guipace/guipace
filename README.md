@@ -25,10 +25,10 @@ ex-finance (MBA) who thinks about infrastructure in terms of cost, risk, and bus
 
 ### What I work with
 
-**Cloud &amp; infra** &nbsp;·&nbsp; AWS · Kubernetes (EKS) · Terraform / OpenTofu · Flux (GitOps) · Karpenter · KEDA · Helm
-**Observability** &nbsp;·&nbsp; Datadog · Prometheus · OpenTelemetry · Grafana
-**Edge &amp; networking** &nbsp;·&nbsp; Cloudflare · Traefik
-**Web** &nbsp;·&nbsp; React · Next.js
+**Cloud &amp; infra** &nbsp;·&nbsp; AWS · Kubernetes (EKS) · Terraform / OpenTofu · Flux (GitOps) · Karpenter · KEDA · Helm<br>
+**Observability** &nbsp;·&nbsp; Datadog · Prometheus · OpenTelemetry · Grafana<br>
+**Edge &amp; networking** &nbsp;·&nbsp; Cloudflare · Traefik<br>
+**Web** &nbsp;·&nbsp; React · Next.js<br>
 **Data** &nbsp;·&nbsp; PostgreSQL · Redis / Valkey
 
 ### Background
