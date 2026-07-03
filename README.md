@@ -34,8 +34,3 @@ Leading **Site Reliability Engineering at Going** — reliability, platform engi
 ### Background
 
 Extensive experience in finance and strategy — an MBA, a private-equity portfolio, corporate development and investor relations — before changing careers to software engineering in 2020. That lens still drives how I approach infrastructure: cost, risk, and business impact, not just uptime.
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=guipace&show_icons=true&hide_border=true&count_private=true&include_all_commits=true" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=guipace&layout=compact&hide_border=true&langs_count=8" height="150" />
-</p>
