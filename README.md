@@ -12,7 +12,7 @@ ex-finance (MBA) who thinks about infrastructure in terms of cost, risk, and bus
   <a href="https://www.guilhermepace.com">
     <img alt="Website" src="https://img.shields.io/badge/Website-29bb89?logo=safari&logoColor=white&style=for-the-badge" />
   </a>
-  <a href="mailto:pace.gui@gmail.com">
+  <a href="mailto:hello@guilhermepace.com">
     <img alt="Email" src="https://img.shields.io/badge/Email-EA4335?logo=gmail&logoColor=white&style=for-the-badge" />
   </a>
 </p>
